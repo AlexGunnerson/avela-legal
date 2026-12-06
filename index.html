@@ -5,30 +5,52 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Avela</title>
 <style>
-  body { margin: 0; background: #FDF8EE; color: #181B25; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 24px 64px; }
-  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
-  h2 { font-size: 1.2rem; margin: 36px 0 8px; color: #3E6650; }
-  a { color: #3E6650; }
-  .meta { color: #5a5d66; font-size: 0.95rem; margin: 0 0 28px; }
-  nav { font-size: 0.95rem; margin-bottom: 32px; }
-  nav a { margin-right: 16px; }
-  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e6dfcf; font-size: 0.9rem; color: #5a5d66; }
-  ul { padding-left: 1.2em; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #FDF8EE; color: #181B25; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; overflow-x: hidden; }
+  .hero { position: relative; max-width: 900px; margin: 0 auto; padding: 56px 24px 8px; text-align: center; }
+  .waves { position: absolute; left: 50%; top: 30px; transform: translateX(-50%); width: 1100px; max-width: none; opacity: .55; pointer-events: none; }
+  .ava { position: relative; width: 300px; height: 300px; object-fit: cover; border-radius: 50%; }
+  h1 { position: relative; font-family: Georgia, "Times New Roman", serif; font-weight: 500; color: #3E6650; font-size: 3.4rem; line-height: 1.15; margin: 18px 0 26px; }
+  .store-btn { display: inline-flex; align-items: center; gap: 10px; background: #3E6650; color: #fff; text-decoration: none; font-size: 1.15rem; font-weight: 600; padding: 16px 34px; border-radius: 999px; box-shadow: 0 6px 18px rgba(62,102,80,.25); }
+  .store-btn svg { width: 22px; height: 22px; fill: #fff; }
+  .support { font-family: Georgia, "Times New Roman", serif; color: #3E6650; font-size: 1.3rem; margin: 26px 0 0; }
+  .row { display: flex; justify-content: center; align-items: center; gap: 28px; margin: 44px 0 0; flex-wrap: wrap; }
+  .row .item { display: flex; align-items: center; gap: 10px; font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; color: #3E6650; }
+  .row .item svg { width: 26px; height: 26px; stroke: #577D67; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .row .item.heart svg { stroke: #E8A37C; }
+  .row .sep { width: 1px; height: 26px; background: #D8CFB8; }
+  footer { text-align: center; margin: 72px 0 0; padding: 20px 24px 28px; border-top: 1px solid #e6dfcf; font-size: 0.9rem; color: #5a5d66; }
+  footer a { color: #3E6650; margin: 0 8px; }
+  @media (max-width: 640px) {
+    h1 { font-size: 2.3rem; }
+    .ava { width: 220px; height: 220px; }
+    .support { font-size: 1.1rem; }
+    .row { gap: 16px; }
+    .row .sep { display: none; }
+  }
 </style>
 </head>
 <body>
-<main>
-<nav><a href="index.html">Avela</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
-<h1>Avela</h1>
-<p>Avela is a wellness app with short guided breathwork, meditation, and gratitude practices, arranged into multi-day Paths.</p>
-<p>There are no accounts and no login. Your practice stays on your device.</p>
-<ul>
-  <li><a href="privacy.html">Privacy Policy</a></li>
-  <li><a href="terms.html">Terms of Use</a></li>
-  <li><a href="support.html">Support</a></li>
-</ul>
-<footer>Questions? Email <a href="mailto:support@getavela.app">support@getavela.app</a>.</footer>
+<main class="hero">
+  <svg class="waves" viewBox="0 0 1100 260" aria-hidden="true">
+    <path d="M-20 150 C 200 60, 380 220, 560 130 S 950 60, 1120 130" fill="none" stroke="#8FAE94" stroke-width="2.5"/>
+    <path d="M-20 200 C 220 120, 420 260, 640 180 S 980 120, 1120 180" fill="none" stroke="#EFB98F" stroke-width="2.5"/>
+  </svg>
+  <img class="ava" src="assets/ava-delighted.png" alt="Ava, the Avela mascot">
+  <h1>Small moments. A brighter you.</h1>
+  <a class="store-btn" href="#">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.49 3.676-3.013 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.1zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.702"/></svg>
+    Download on the App Store
+  </a>
+  <p class="support">Short guided meditation, breathwork, and gratitude practices.</p>
+  <div class="row">
+    <span class="item"><svg viewBox="0 0 24 24"><path d="M12 21c-2.8-2.2-4.2-4.9-4.2-7.6 1.6 0 3.1.6 4.2 1.7 1.1-1.1 2.6-1.7 4.2-1.7 0 2.7-1.4 5.4-4.2 7.6z"/><path d="M12 15.1c-.9-1.6-1.3-3.3-1.1-5.2.2-1.7.7-3 1.1-3.9.4.9.9 2.2 1.1 3.9.2 1.9-.2 3.6-1.1 5.2z"/><path d="M7.8 13.4C5.6 12.6 3.9 11 3 8.7c2.1-.3 4 .2 5.6 1.4M16.2 13.4c2.2-.8 3.9-2.4 4.8-4.7-2.1-.3-4 .2-5.6 1.4"/></svg>Meditation</span>
+    <span class="sep"></span>
+    <span class="item"><svg viewBox="0 0 24 24"><path d="M9.59 4.59A2 2 0 1 1 11 8H2"/><path d="M17.73 7.73A2.5 2.5 0 1 1 19.5 12H2"/><path d="M12.59 19.41A2 2 0 1 0 14 16H2"/></svg>Breathwork</span>
+    <span class="sep"></span>
+    <span class="item heart"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>Gratitude</span>
+  </div>
 </main>
+<footer>© 2026 Avela <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="support.html">Support</a></footer>
 </body>
 </html>
