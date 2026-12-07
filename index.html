@@ -3,13 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Avela</title>
+<title>Avela — Meditation, Breathwork &amp; Gratitude App for iPhone</title>
+<meta name="description" content="Avela is a meditation, breathwork, and gratitude app for iPhone. Short guided sessions of about 1 to 10 minutes, plus multi-day Paths for a racing mind, winding down at night, and rough mornings.">
+<meta property="og:title" content="Avela — Meditation, Breathwork & Gratitude">
+<meta property="og:description" content="Small moments. A brighter you. Short guided meditation, breathwork, and gratitude practices for iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getavela.app/">
+<meta property="og:image" content="https://getavela.app/assets/shots/1-explore.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Avela",
+  "operatingSystem": "iOS",
+  "applicationCategory": "HealthApplication",
+  "url": "https://getavela.app/",
+  "description": "Avela is a meditation, breathwork, and gratitude app for iPhone. Sessions run about 1 to 10 minutes."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How long should I meditate each day?", "acceptedAnswer": { "@type": "Answer", "text": "Even five minutes a day can make a difference. Consistency matters more than length, so a short daily session beats a long one you skip. You can add time as it starts to feel easy." } },
+    { "@type": "Question", "name": "What is the difference between meditation and breathwork?", "acceptedAnswer": { "@type": "Answer", "text": "Meditation trains your attention, usually by noticing your breath, body, or thoughts without changing them. Breathwork changes your breathing on purpose, with a set pace or pattern. Many people use both: breathwork to settle quickly, meditation to stay with what's there." } },
+    { "@type": "Question", "name": "What is the best time of day to meditate?", "acceptedAnswer": { "@type": "Answer", "text": "The best time is the one you can keep. Mornings help you start the day steady, and evenings help you wind down before sleep. Tying it to something you already do, like your morning coffee, makes it easier to remember." } },
+    { "@type": "Question", "name": "How do I start a gratitude practice?", "acceptedAnswer": { "@type": "Answer", "text": "Once a day, name a few specific things that went well, big or small. Specific beats general: “a friend texted to check on me” lands more than “my friends.” You can write them down or simply think them through." } },
+    { "@type": "Question", "name": "How do I build a daily meditation habit?", "acceptedAnswer": { "@type": "Answer", "text": "Start small, with a few minutes at the same time each day, tied to something you already do. A guided app like Avela can help by telling you what to do next. If you miss a day, just start again tomorrow." } },
+    { "@type": "Question", "name": "Can meditation help with a racing mind?", "acceptedAnswer": { "@type": "Answer", "text": "Many people find that meditation helps them feel less pulled along by busy thoughts. The aim isn't to stop thinking but to notice a thought and gently return to your breath. Slowing your exhale for a minute or two first can make that easier." } }
+  ]
+}
+</script>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; background: #FDF8EE; color: #181B25; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; overflow-x: hidden; }
   .hero { position: relative; max-width: 900px; margin: 0 auto; padding: 56px 24px 8px; text-align: center; }
   .waves { position: absolute; left: 50%; top: 30px; transform: translateX(-50%); width: 1100px; max-width: none; opacity: .55; pointer-events: none; }
-  .lockup { position: relative; width: 470px; max-width: 86vw; height: auto; }
+  .ava { position: relative; width: 300px; height: 300px; object-fit: cover; border-radius: 50%; }
   h1 { position: relative; font-family: Georgia, "Times New Roman", serif; font-weight: 500; color: #3E6650; font-size: 3.4rem; line-height: 1.15; margin: 18px 0 26px; }
   .store-btn { display: inline-flex; align-items: center; gap: 10px; background: #3E6650; color: #fff; text-decoration: none; font-size: 1.15rem; font-weight: 600; padding: 16px 34px; border-radius: 999px; box-shadow: 0 6px 18px rgba(62,102,80,.25); }
   .store-btn svg { width: 22px; height: 22px; fill: #fff; }
@@ -19,13 +50,37 @@
   .row .item svg { width: 26px; height: 26px; stroke: #577D67; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
   .row .item.heart svg { stroke: #E8A37C; }
   .row .sep { width: 1px; height: 26px; background: #D8CFB8; }
+  .section { max-width: 760px; margin: 0 auto; padding: 52px 24px 0; }
+  .section h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; color: #3E6650; font-size: 2rem; line-height: 1.2; margin: 0 0 14px; text-align: center; }
+  .section p { margin: 0 0 14px; }
+  .shots-wrap { max-width: 1100px; margin: 0 auto; padding: 52px 0 0; }
+  .shots-wrap h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; color: #3E6650; font-size: 2rem; margin: 0 24px 18px; text-align: center; }
+  .shots { display: flex; gap: 20px; overflow-x: auto; padding: 4px 24px 16px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+  .shots figure { margin: 0; flex: 0 0 auto; scroll-snap-align: start; text-align: center; }
+  .shots img { width: 232px; height: auto; border-radius: 20px; box-shadow: 0 10px 30px rgba(62,102,80,.18); display: block; }
+  .shots figcaption { font-size: 0.95rem; color: #5a5d66; margin-top: 10px; max-width: 232px; }
+  .track { margin: 0 0 26px; }
+  .track h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; color: #3E6650; font-size: 1.35rem; margin: 0 0 6px; }
+  .track p { margin: 0; }
+  .lockup-break { text-align: center; padding: 56px 24px 0; }
+  .lockup-break img { width: 470px; max-width: 86vw; height: auto; }
+  .situations { list-style: none; margin: 18px 0 0; padding: 0; text-align: center; }
+  .situations li { font-family: Georgia, "Times New Roman", serif; font-size: 1.2rem; color: #3E6650; padding: 10px 0; border-top: 1px solid #e6dfcf; }
+  .situations li:first-child { border-top: none; }
+  .faq h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; color: #3E6650; font-size: 1.2rem; margin: 26px 0 6px; }
+  .faq h3:first-of-type { margin-top: 8px; }
+  .faq p { margin: 0; }
   footer { text-align: center; margin: 72px 0 0; padding: 20px 24px 28px; border-top: 1px solid #e6dfcf; font-size: 0.9rem; color: #5a5d66; }
   footer a { color: #3E6650; margin: 0 8px; }
   @media (max-width: 640px) {
     h1 { font-size: 2.3rem; }
+    .ava { width: 220px; height: 220px; }
     .support { font-size: 1.1rem; }
     .row { gap: 16px; }
     .row .sep { display: none; }
+    .section h2, .shots-wrap h2 { font-size: 1.6rem; }
+    .shots img { width: 200px; }
+    .shots figcaption { max-width: 200px; }
   }
 </style>
 </head>
@@ -35,7 +90,7 @@
     <path d="M-20 150 C 200 60, 380 220, 560 130 S 950 60, 1120 130" fill="none" stroke="#8FAE94" stroke-width="2.5"/>
     <path d="M-20 200 C 220 120, 420 260, 640 180 S 980 120, 1120 180" fill="none" stroke="#EFB98F" stroke-width="2.5"/>
   </svg>
-  <img class="lockup" src="assets/lockup-1.png" alt="Avela">
+  <img class="ava" src="assets/ava-delighted.png" alt="Ava, the Avela mascot">
   <h1>Small moments. A brighter you.</h1>
   <a class="store-btn" href="#">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.03 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.49 3.676-3.013 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.1zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.702"/></svg>
@@ -50,6 +105,86 @@
     <span class="item heart"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>Gratitude</span>
   </div>
 </main>
+
+<section class="section">
+  <h2>What is Avela</h2>
+  <p>Avela is a meditation, breathwork, and gratitude app for iPhone. Sessions run about 1 to 10 minutes, so they fit into a real day. You can pick something for how you feel right now, or follow a Path, a guided arc that runs over several days. Ava, Avela's guide, keeps each step simple: small moments, a brighter you.</p>
+</section>
+
+<section class="shots-wrap">
+  <h2>A look inside</h2>
+  <div class="shots">
+    <figure>
+      <img src="assets/shots/1-explore.jpg" alt="Avela Explore screen on iPhone showing a shelf of guided meditation and breathwork Paths and “For right now” shelves of short sessions.">
+      <figcaption>Find a Path, or something for right now.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/shots/2-today.jpg" alt="Avela Today screen on iPhone showing today's practice from a guided Path with a Begin button.">
+      <figcaption>Today's step is ready when you are.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/shots/3-session.jpg" alt="Avela guided meditation session on iPhone with audio playing and the time remaining shown.">
+      <figcaption>Press play and let Ava guide you.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/shots/4-path.jpg" alt="Avela Path detail screen on iPhone listing each day of a guided multi-day meditation and breathwork Path.">
+      <figcaption>One short practice a day, in order.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/shots/5-you.jpg" alt="Avela You screen on iPhone showing a weekly practice goal and meditation, breathwork, and gratitude practice stats.">
+      <figcaption>See your week take shape.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <h2>The tracks</h2>
+  <div class="track">
+    <h3>Meditation</h3>
+    <p>Meditation is the practice of resting your attention on one thing, like your breath or the sounds around you, and gently coming back when your mind wanders. It can help you feel calmer, more focused, and less caught up in busy thoughts. Avela's guided meditations are short and beginner-friendly.</p>
+  </div>
+  <div class="track">
+    <h3>Breathwork</h3>
+    <p>Breathwork means breathing in a deliberate pattern, such as slowing your exhale or counting each breath. Changing how you breathe is one of the quickest ways to shift how you feel, whether you want to settle down or wake up. Avela guides the pace with audio, so you just follow along.</p>
+  </div>
+  <div class="track">
+    <h3>Gratitude</h3>
+    <p>A gratitude practice is the habit of noticing what is going well, even on hard days. Writing down or reflecting on a few good things can help you feel more positive and more connected to your life. Avela's gratitude sessions give you a simple prompt and a few quiet minutes to answer it.</p>
+  </div>
+</section>
+
+<div class="lockup-break">
+  <img src="assets/lockup-1.png" alt="Avela">
+</div>
+
+<section class="section">
+  <h2>Paths</h2>
+  <p>A Path is a guided multi-day arc built around one situation. Each day you do one short practice, in order, and each one builds on the last. You don't have to plan anything; you open the app and today's step is waiting. Paths are a gentle way to give a hard stretch some steady support.</p>
+  <ul class="situations">
+    <li>For a mind that keeps racing.</li>
+    <li>For a head that won't slow down at night.</li>
+    <li>For mornings that start rough.</li>
+    <li>For a busy head at work.</li>
+    <li>For getting through a hard season.</li>
+  </ul>
+</section>
+
+<section class="section faq">
+  <h2>Common questions</h2>
+  <h3>How long should I meditate each day?</h3>
+  <p>Even five minutes a day can make a difference. Consistency matters more than length, so a short daily session beats a long one you skip. You can add time as it starts to feel easy.</p>
+  <h3>What is the difference between meditation and breathwork?</h3>
+  <p>Meditation trains your attention, usually by noticing your breath, body, or thoughts without changing them. Breathwork changes your breathing on purpose, with a set pace or pattern. Many people use both: breathwork to settle quickly, meditation to stay with what's there.</p>
+  <h3>What is the best time of day to meditate?</h3>
+  <p>The best time is the one you can keep. Mornings help you start the day steady, and evenings help you wind down before sleep. Tying it to something you already do, like your morning coffee, makes it easier to remember.</p>
+  <h3>How do I start a gratitude practice?</h3>
+  <p>Once a day, name a few specific things that went well, big or small. Specific beats general: “a friend texted to check on me” lands more than “my friends.” You can write them down or simply think them through.</p>
+  <h3>How do I build a daily meditation habit?</h3>
+  <p>Start small, with a few minutes at the same time each day, tied to something you already do. A guided app like Avela can help by telling you what to do next. If you miss a day, just start again tomorrow.</p>
+  <h3>Can meditation help with a racing mind?</h3>
+  <p>Many people find that meditation helps them feel less pulled along by busy thoughts. The aim isn't to stop thinking but to notice a thought and gently return to your breath. Slowing your exhale for a minute or two first can make that easier.</p>
+</section>
+
 <footer>© 2026 Avela <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="support.html">Support</a></footer>
 </body>
 </html>

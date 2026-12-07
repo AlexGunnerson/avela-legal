@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getavela.app/sitemap.xml
